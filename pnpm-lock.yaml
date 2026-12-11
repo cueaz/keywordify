@@ -188,7 +188,7 @@ catalogs:
       version: 2.5.15
     '@tsconfig/bases':
       specifier: ^1.0.26
-      version: 1.0.30
+      version: 1.0.31
     '@types/node':
       specifier: ^26.1.1
       version: 26.6.11
@@ -235,7 +235,7 @@ importers:
         version: 2.5.15
       '@tsconfig/bases':
         specifier: 'catalog:'
-        version: 1.0.30
+        version: 1.0.31
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.11
@@ -526,8 +526,8 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@tsconfig/bases@1.0.30':
-    resolution: {integrity: sha512-YsQOdAPkOhFnKVYMmM2MhBqIdUnQ/mKoS0rln32j0SmPg/tF+fFBdzqVR5yEJHhbQJ0A2ux6m6tFCaucAGmMFQ==}
+  '@tsconfig/bases@1.0.31':
+    resolution: {integrity: sha512-0RSRB5q/WwVggSdYLt+tL4/JwTb+kZaDAm1ET3VDV70iWXSTiatc171LPE+bdarpq1X7yUhj2yL3HAH4Tm483g==}
 
   '@turbo/darwin-64@2.11.13':
     resolution: {integrity: sha512-5IT29i4j55E5O66+la7L8Y46ut7dFaNZqrgUIYYNtcpMt9Ql7aYnSQb/6tZ+prE2AfX1RBCAtRJE41txS2rG3w==}
@@ -1340,7 +1340,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@tsconfig/bases@1.0.30': {}
+  '@tsconfig/bases@1.0.31': {}
 
   '@turbo/darwin-64@2.11.13':
     optional: true
